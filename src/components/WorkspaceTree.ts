@@ -31,7 +31,7 @@ export function createWorkspaceTree(): HTMLElement {
 
   const header = document.createElement('div');
   header.className = 'workspace-tree-header';
-  header.innerHTML = `<span>Workspace</span><button class="workspace-icon-btn" data-act="new-root" title="New folder">+</button><button class="workspace-icon-btn" data-act="import-folder" title="Import folder">📁</button><button class="workspace-icon-btn" data-act="collab" title="Sharing">⋯</button>`;
+  header.innerHTML = `<span>Personal workspace</span><button class="workspace-icon-btn" data-act="new-root" title="New folder">+</button><button class="workspace-icon-btn" data-act="import-folder" title="Import folder">📁</button><button class="workspace-icon-btn" data-act="collab" title="Sharing">⋯</button>`;
   el.appendChild(header);
   mountWorkspaceSwitcher(header);
 

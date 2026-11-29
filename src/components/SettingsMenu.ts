@@ -146,8 +146,8 @@ function renderPanelContent(): void {
 
       content.appendChild(authSection);
 
-      // ─── Your Space Section ───
-      const spaceSection = createSection('Your Space');
+      // ─── Workspace Section ───
+      const spaceSection = createSection('Workspace');
 
       const banner = document.createElement('div');
       banner.className = 'space-banner';

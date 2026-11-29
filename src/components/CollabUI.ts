@@ -49,7 +49,7 @@ export function mountWorkspaceSwitcher(header: HTMLElement): void {
   header.prepend(select);
 
   const refresh = async () => {
-    select.innerHTML = `<option value="personal">${workspaceSwitcherLabel('personal', 'Personal')}</option>`;
+    select.innerHTML = `<option value="personal">${workspaceSwitcherLabel('personal', 'Personal')}</option><option disabled>Team - Coming soon</option>`;
     if (!isFirebaseConfigured() || !isAuthenticated()) {
       select.disabled = true;
       return;
